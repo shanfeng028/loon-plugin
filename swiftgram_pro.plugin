@@ -5,8 +5,8 @@
 #!datetime=2026-03-26
 
 [Script]
-http-request ^https?:\/\/(t\.me|telegram\.me)\/ script-path=https://your-domain.com/swiftgram_pro.js, requires-body=false, timeout=5
-http-request ^tg:\/\/ script-path=https://your-domain.com/swiftgram_pro.js, requires-body=false, timeout=5
+http-request ^https?:\/\/(t\.me|telegram\.me)\/ script-path=https://raw.githubusercontent.com/shanfeng028/loon-plugin/main/swiftgram_pro.js, requires-body=false, timeout=5
+http-request ^tg:\/\/ script-path=https://raw.githubusercontent.com/shanfeng028/loon-plugin/main/swiftgram_pro.js, requires-body=false, timeout=5
 
 [MITM]
 hostname = t.me, telegram.me
